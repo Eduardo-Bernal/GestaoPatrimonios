@@ -1,0 +1,6 @@
+@GestaoDePatrimonio_HostAddress = http://localhost:5077
+
+GET {{GestaoDePatrimonio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
